@@ -1,0 +1,72 @@
+ body {
+  margin: 0;
+  font-family: sans-serif;
+  background: hsl(0, 0%, 100%);
+
+}
+
+ .photobooth {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  align-items: flex-start;
+  border-color: yellow;
+  border-width: 2px;
+  border-style: solid;
+
+}
+
+
+.controls {
+  width: 250px;
+  background: #fff;
+  padding: 20px;
+} */
+
+ .controls button {
+  padding: 8px 12px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+} 
+
+ .rgb {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.rgb label {
+  font-size: 14px;
+}
+
+.rgb input {
+  width: 100%;
+}
+
+/* Video + Canvas (right side) */
+ .player {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+} 
+ 
+.photo {
+  display: none; /* canvas hidden like tutorial */
+   width: 300px; 
+ border-radius: 10px;   
+}
+
+ .strip {
+  margin-top: 20px;
+  padding: 20px;
+  background: #fff;
+  display: flex;  
+  flex-wrap: wrap;
+  gap: 10px;
+}

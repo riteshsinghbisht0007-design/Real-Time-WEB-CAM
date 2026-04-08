@@ -1,0 +1,16 @@
+{
+  "name": "d-19-unreal-web-cam",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "start" : "browser-sync start --server --files 'index.html, style.css, script.js'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  }
+}
